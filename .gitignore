@@ -1,0 +1,8 @@
+# Environment variable files (secrets)
+*.env
+
+# Log files
+*.log
+
+# Temporary folder
+temp/
